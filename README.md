@@ -1,111 +1,69 @@
 # Damilola | Websites & Web Applications
 
-### Frontend Developer | React | JavaScript | TypeScript
+**Frontend Developer | React | TypeScript | Tailwind CSS | Firebase**
 
-I'm a Frontend Developer based in Lagos, Nigeria, with a focus on building responsive websites and functional web applications.
+I'm a Frontend Developer based in Lagos, Nigeria, building responsive websites and functional web applications, from business websites to apps that help people manage everyday activities.
 
-I enjoy turning ideas into practical solutions, from business websites to applications that help people manage everyday activities. I have hands-on experience with React, JavaScript, TypeScript, Tailwind CSS and Firebase, and I continue to strengthen my skills by building and deploying projects.
+I started learning web development in 2023 and have since built and deployed several live projects with React, TypeScript, Tailwind CSS and Firebase. I keep improving by shipping real work.
 
 ## Technical Skills
 
 - **Frontend:** HTML5, CSS3, JavaScript, TypeScript, React
-- **Styling:** Tailwind CSS
+- **Styling:** Tailwind CSS, Responsive Web Design
 - **Backend and Database:** Firebase, Cloud Firestore
-- **Tools:** Git, GitHub, Vite
-- **Other:** REST API Integration, Responsive Web Design
+- **Tools:** Git, GitHub, Vite, React Router
+- **Other:** REST API Integration
 
 ## Featured Projects
 
 ### 1. Reformers Community App
-
-A community platform built to help manage members, announcements, attendance, assignments and other community activities.
+A community platform built to help manage members, announcements, attendance, assignments and other community activities. Live and in use by real community members.
 
 - Built with React, TypeScript, Tailwind CSS and Firebase.
 - Includes separate admin and member dashboards.
 - Supports member registration, approval, attendance tracking and community announcements.
 
-**Live Website:** https://reformers-community-app.web.app/
-
-**GitHub Repository:** https://github.com/Damilola-Dev1/reformers-community-app
+[Live Website](https://reformers-community-app.web.app/) | [GitHub Repository](https://github.com/Damilola-Dev1/reformers-community-app)
 
 ### 2. Pwesh Beauty Hub
-
 A website developed for a beauty studio and training centre in Lagos, Nigeria.
 
-- Built with React, TypeScript and Tailwind CSS.
+- Built with React, TypeScript, Tailwind CSS, Vite and React Router.
 - Showcases beauty services, training programmes and previous work.
 - Includes an interactive gallery and WhatsApp enquiry functionality.
-- Designed for mobile and desktop devices.
+- Mobile Lighthouse scores: 91 performance, 100 accessibility, 100 best practices, 100 SEO.
 
-**Live Website:** https://pwesh-beauty-hub.netlify.app/
+[Live Website](https://pwesh-beauty-hub.netlify.app/) | [GitHub Repository](https://github.com/Damilola-Dev1/pwesh-beauty-hub)
 
-**GitHub Repository:** https://github.com/Damilola-Dev1/pwesh-beauty-hub
+### 3. Rophen Visuals
+A website for a mobile videographer and photography business serving individuals, brands and events.
 
-### 3. Cedars School Management System
-A school management application built to streamline student records, fee tracking, attendance, and academic results.
+- Built with React, TypeScript and Tailwind CSS.
+- Includes a video gallery and a booking form for client enquiries.
+- Mobile-first layout, deployed on Vercel.
 
-**Tech Stack:** React, TypeScript, Tailwind CSS, Firebase
+[Live Website](https://rophen-visuals.vercel.app/) | [GitHub Repository](https://github.com/Damilola-Dev1/rophen-visuals)
 
-**Status:** Core application completed; security review pending.
+### 4. Cedars School Management System
+A school management application built to streamline student records, fee tracking, attendance and academic results.
 
-### 4. Expense Tracker
+- Built with React, TypeScript, Tailwind CSS and Firebase.
+- Status: core application completed; security review pending.
 
-A personal expense management application built to practise JavaScript and application development fundamentals.
-
-- Built with HTML, CSS and Vanilla JavaScript.
-- Supports adding, editing and deleting expenses.
-- Includes date filtering, form validation and localStorage persistence.
-- Supports recording expenses in Naira and Dollars.
-
-**GitHub Repository:** https://github.com/Damilola-Dev1/expense-tracker
-
-### 5. Nigeria Weather App
-
-A weather application that provides current weather information for the capital cities of Nigeria's 36 states and the Federal Capital Territory.
-
-- Built with HTML, CSS and Vanilla JavaScript.
-- Integrates the OpenWeatherMap API.
-- Displays temperature, humidity, wind speed and weather conditions.
-- Includes API response handling and error management.
-
-**Live Website:** https://nigeria-weather-app.netlify.app/
-
-**GitHub Repository:** https://github.com/Damilola-Dev1/nigeria-weather-app
+[Live Website](https://cedars-school-admin.vercel.app/sign-in/) | [GitHub Repository](https://github.com/Damilola-Dev1/cedars-school-admin)
 
 ## Other Projects
 
-- **[Contact Book](https://github.com/Damilola-Dev1/Contact-book-crud):** A contact management application with add, edit, delete, search and localStorage functionality.
-- **[Random Quote Generator](https://github.com/Damilola-Dev1/quote-generator):** A JavaScript application that fetches random quotes using the DummyJSON API.
-- **[Oluwakorede Eunice Portfolio](https://oluwakorede-eunice-portfolio.netlify.app/):** A personal portfolio website built with HTML and CSS.
-
-## A Little More About Me
-
-- Based in Lagos, Nigeria.
-- Started learning web development in 2023.
-- Interested in frontend development and building useful web applications.
-- Continuously learning and improving through practical projects.
+- [Nigeria Weather App](https://nigeria-weather-app.netlify.app/) ([code](https://github.com/Damilola-Dev1/nigeria-weather-app)): current weather for the capital cities of Nigeria's 36 states and the FCT, using the OpenWeatherMap API. Built with HTML, CSS and Vanilla JavaScript.
+- [Expense Tracker](https://github.com/Damilola-Dev1/expense-tracker): add, edit and delete expenses in Naira and Dollars, with date filtering, form validation and localStorage persistence.
+- [Contact Book](https://github.com/Damilola-Dev1/Contact-book-crud): contact management with add, edit, delete, search and localStorage.
+- [Random Quote Generator](https://github.com/Damilola-Dev1/quote-generator): fetches random quotes using the DummyJSON API.
+- [Oluwakorede Eunice Portfolio](https://oluwakorede-eunice-portfolio.netlify.app/): a personal portfolio website built with HTML and CSS.
 
 ## Contact
 
-**Email:** thedamilola123@gmail.com
+I'm open to frontend development roles, collaborations and freelance projects.
 
-**GitHub:** https://github.com/Damilola-Dev1
-
-**LinkedIn:** https://www.linkedin.com/in/damilola-samuel-a-a3bb6b360/
-
-I'm open to frontend development opportunities, collaborations and freelance projects.
-
-<!--
-**Damilola-Dev1/Damilola-Dev1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Email: [thedamilola123@gmail.com](mailto:thedamilola123@gmail.com)
+- LinkedIn: [linkedin.com/in/damilola-frontend-developer](https://www.linkedin.com/in/damilola-frontend-developer/)
+- Portfolio: [damilola-webdeveloper.vercel.app](https://damilola-webdeveloper.vercel.app)
